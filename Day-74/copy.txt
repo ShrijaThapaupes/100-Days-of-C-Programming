@@ -1,0 +1,4 @@
+Enter source filename: info.txt
+Enter destination filename: copy.txt
+
+File copied successfully!
